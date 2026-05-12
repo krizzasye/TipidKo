@@ -1,0 +1,6 @@
+<!-- res/drawable/bg_popup_pink_light.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#FFF0F5"/>
+    <corners android:radius="12dp"/>
+</shape>

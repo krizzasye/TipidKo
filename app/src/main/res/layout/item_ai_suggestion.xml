@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/suggestionCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="0dp"
+    android:clickable="false"
+    android:focusable="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- ICON + TITLE + BADGE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/suggestionIcon"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginEnd="12dp" />
+
+            <!-- TITLE -->
+            <TextView
+                android:id="@+id/suggestionTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Sample Title"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#111827" />
+
+            <!-- BADGE -->
+            <TextView
+                android:id="@+id/suggestionTypeBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="achievement"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:background="@drawable/bg_badge"
+                android:layout_marginStart="8dp" />
+
+        </LinearLayout>
+
+        <!-- DESCRIPTION -->
+        <TextView
+            android:id="@+id/suggestionDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textSize="14sp"
+            android:textColor="#374151" />
+
+        <!-- ACTION BUTTON (FIXED ID!) -->
+        <Button
+            android:id="@+id/aiSuggestionAction"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:paddingLeft="22dp"
+            android:paddingRight="22dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:text="Action"
+            android:textSize="14sp"
+            android:background="@drawable/bg_button"
+            android:textColor="#FFFFFF"
+            android:elevation="0dp"
+            android:stateListAnimator="@null"
+            android:layout_gravity="start" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

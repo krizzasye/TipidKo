@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!-- Category Icon -->
+    <ImageView
+        android:id="@+id/imgCategoryIcon"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:src="@drawable/ic_food"
+        android:layout_marginEnd="10dp"/>
+
+    <!-- Category name + remaining -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1">
+
+        <!-- Category Name -->
+        <TextView
+            android:id="@+id/tvCategoryName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Food"
+            android:textSize="15sp"
+            android:textColor="#333"/>
+
+        <!-- Wrapper so we can HIDE this entire row -->
+        <LinearLayout
+            android:id="@+id/layoutRemaining"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvCategoryRemaining"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="₱40 / ₱50 remaining"
+                android:textSize="13sp"
+                android:textColor="#00897B"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">TipidKo</string>
+
+    <string-array name="category_items">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Supplies</item>
+        <item>Savings</item>
+        <item>Others</item>
+    </string-array>
+</resources>

@@ -1,0 +1,30 @@
+<resources>
+
+    <!-- Original app colors (KEEP THESE!) -->
+    <color name="colorPrimary">#FF69B4</color>
+    <color name="colorPrimaryDark">#FF4081</color>
+    <color name="colorAccent">#FFC1E3</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- DARK MODE COLORS -->
+    <color name="bg_app">#121212</color>
+    <color name="bg_card">#1E1E1E</color>
+    <color name="bg_card_soft">#2A1A22</color>
+
+    <!-- Stats -->
+    <color name="bg_stat_green">#1C3325</color>
+
+    <!-- Text -->
+    <color name="text_main">#FFFFFF</color>
+    <color name="text_secondary">#CCCCCC</color>
+    <color name="text_hint">#AAAAAA</color>
+
+    <!-- Borders -->
+    <color name="border_soft_pink">#E96F9F</color>
+
+    <!-- Icons -->
+    <color name="icon_pink">#FF96B8</color>
+    <color name="icon_gray">#C0C0C0</color>
+
+</resources>

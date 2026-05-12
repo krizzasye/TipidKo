@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Light and soft pink theme -->
+    <style name="Theme.TipidKo" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Main colors -->
+        <item name="colorPrimary">#FF69B4</item> <!-- soft pink -->
+        <item name="colorPrimaryVariant">#FF85C1</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FFC1E3</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <!-- Background and text -->
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:textColorPrimary">#333333</item>
+        <item name="android:textColorSecondary">#777777</item>
+
+        <!-- Button colors -->
+        <item name="android:buttonStyle">@style/Widget.MaterialComponents.Button</item>
+        <item name="colorControlActivated">#FF69B4</item>
+
+        <!-- Status & Navigation bar -->
+        <item name="android:statusBarColor">#FF69B4</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+    </style>
+</resources>

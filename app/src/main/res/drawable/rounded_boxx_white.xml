@@ -1,0 +1,14 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Softer white with a hint of pink to blend with #FFF6FB background -->
+    <solid android:color="#FFFFFFFF" />
+
+    <!-- Rounded corners -->
+    <corners android:radius="14dp" />
+
+    <!-- Subtle border stroke to give definition -->
+    <stroke
+        android:width="1dp"
+        android:color="#FFE1F1" /> <!-- light pink border -->
+</shape>

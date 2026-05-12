@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "837572340215",
+    "project_id": "tipidko-967e2",
+    "storage_bucket": "tipidko-967e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:837572340215:android:f3837da2bf7e806fba66f2",
+        "android_client_info": {
+          "package_name": "com.example.tipidko"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC86YrenPekQ0E0XN36AG9q5A9U2PFsNI8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

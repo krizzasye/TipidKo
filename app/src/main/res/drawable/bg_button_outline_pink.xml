@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- When the button is pressed -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#E91E63"/> <!-- Pink background when pressed -->
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+
+    <!-- Default (unpressed) state -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent"/> <!-- Transparent background -->
+            <stroke android:width="2dp" android:color="#E91E63"/> <!-- Pink outline -->
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+
+</selector>
